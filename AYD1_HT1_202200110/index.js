@@ -4,7 +4,7 @@ const app = express();
 app.get('/', (req, res) => {
   res.json({
     nombre: 'Evelyn',
-    cancion_favorita: 'Aprender a quererte'
+    albun_favorito: 'Balas perdidas'
   });
 });
 
